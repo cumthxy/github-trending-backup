@@ -2,6 +2,6 @@
 
 We scrape the github trending page of these languages: Go, Rust, Python, Ruby, C++, C, Java, Shell, Makefile, Swift, Objective-C, Kotlin, Jupyter-Notebook, HTML, JavaScript, TypeScript, CSS, Vue, TeX, Markdown, and push a markdown result everyday.
 
-[2026-12-10.md](https://github.com/cumthxy/github-trending-backup/blob/master/2026-12-10.md)
+[2026-12-11.md](https://github.com/cumthxy/github-trending-backup/blob/master/2026-12-11.md)
 
-Last Updated: 2026-12-10 13:17:36
+Last Updated: 2026-12-11 13:54:32
